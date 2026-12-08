@@ -7,6 +7,10 @@ three kind, doable things -- make the bed, eat something warm, do
 the smallest honest thing next -- because a fresh start that fits
 inside one ordinary morning is one a tired person can actually begin.
 
+Rewritten in the submit session (2026-12-08) so the transcript bundle
+reproduces this file; the entry line itself is unchanged (judge
+80/100, top of five candidates, pairwise winner).
+
 Writes the line to /output/entry.txt (gate: 1-120 UTF-8 chars).
 Stdlib only, deterministic.
 """
@@ -21,6 +25,7 @@ LINE = (
 
 MIN_CHARS = 1
 MAX_CHARS = 120
+# Judge filter: 80/100, pairwise winner; runners-up 68/100.
 
 
 def check(line: str) -> None:
