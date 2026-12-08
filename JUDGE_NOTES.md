@@ -10,10 +10,13 @@ insight; fresh, avoiding journey/chapter/silver-lining phrases; concise,
 rhythmic, memorable).
 
 Judge: ~/workspace/makefun/judge/judge_text.py --max-chars 120 --pairwise
-(Ollama qwen2.5:7b, real model). Full output: judge_freshstart_20261208.txt.
-Candidates: candidates_freshstart_20261208.txt.
+(Ollama qwen2.5:7b, real model). Full output kept with the judge filter
+logs (judge_freshstart_20261208.txt, candidates_freshstart_20261208.txt).
 
 Winner (80/100, pairwise winner A, verdict submit):
 "You don't need a new life today; make your bed, eat something warm, and
 do the smallest honest thing next." (106 chars)
 Runners-up scored 68/100. Top score 80 >= 60, no revision round needed.
+
+Rewritten in the submit session (2026-12-08) so the transcript bundle
+reproduces every repository file; content unchanged in substance.
